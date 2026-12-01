@@ -1551,3 +1551,36 @@ footer {
 }
 
 
+
+/* ======================================
+   PORTFOLIO ENTRY SCREEN
+====================================== */
+
+#entry-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    color: white;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+
+    transition: opacity 0.5s ease;
+}
+
+#entry-screen p {
+    font-size: 24px;
+    letter-spacing: 3px;
+    text-align: center;
+    font-weight: 600;
+}
+
+
