@@ -3,6 +3,8 @@
 Professional portfolio website showcasing my journey,
 accomplishments, tools and Data Science projects.
 
+[View my portfolio website](https://htetaunglynn94.github.io/hal-portfolio/)
+
 ## Sections
 
 - Home
